@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+frontend/dist/
+autoshield_snapshots/
+autoshield_emergency_backups/
+autoshield_quarantine/
+autoshield_data/
+*.jsonl
+.env
+.env.local

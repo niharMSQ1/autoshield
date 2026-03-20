@@ -1,0 +1,149 @@
+/**
+ * Color themes — applied via <html data-theme="dark|light">.
+ * Preference (incl. system) is stored separately; inline script sets initial data-theme to avoid flash.
+ */
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg-base: #080a0e;
+  --bg-elevated: #0e1219;
+  --bg-card: #121820;
+  --bg-card-hover: #161d28;
+  --bg-input: #0c1018;
+
+  --border-subtle: rgba(212, 175, 106, 0.08);
+  --border-default: rgba(148, 163, 184, 0.12);
+  --border-strong: rgba(212, 175, 106, 0.22);
+
+  --accent: #d4af6a;
+  --accent-bright: #e8c97a;
+  --accent-muted: rgba(212, 175, 106, 0.15);
+  --accent-glow: rgba(212, 175, 106, 0.12);
+
+  --text: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-tertiary: #64748b;
+  --danger: #f87171;
+  --danger-bg: rgba(248, 113, 113, 0.08);
+  --safe: #4ade80;
+  --safe-bg: rgba(74, 222, 128, 0.08);
+  --info: #60a5fa;
+  --info-bg: rgba(96, 165, 250, 0.08);
+
+  --anomaly-bg: rgba(248, 113, 113, 0.07);
+  --anomaly-border: rgba(248, 113, 113, 0.2);
+  --normal-bg: rgba(74, 222, 128, 0.05);
+  --normal-border: rgba(74, 222, 128, 0.12);
+
+  --row-anomaly-fg: #fecaca;
+  --row-normal-fg: #bbf7d0;
+  --badge-anomaly-bg: rgba(248, 113, 113, 0.2);
+  --badge-anomaly-fg: #fecaca;
+  --badge-normal-bg: rgba(74, 222, 128, 0.15);
+  --badge-normal-fg: #86efac;
+
+  --banner-danger-fg: #fecaca;
+  --banner-info-fg: #bfdbfe;
+  --banner-success-fg: #bbf7d0;
+
+  --btn-danger-fg: #fecaca;
+  --btn-danger-bg: rgba(248, 113, 113, 0.12);
+  --btn-danger-bg-hover: rgba(248, 113, 113, 0.2);
+
+  --table-row-hover: rgba(255, 255, 255, 0.02);
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.45);
+  --shadow-md: 0 4px 24px rgba(0, 0, 0, 0.35);
+  --shadow-glow: 0 0 0 1px var(--accent-glow), 0 8px 32px rgba(0, 0, 0, 0.4);
+
+  --hero-gradient-start: var(--text);
+  --hero-gradient-end: var(--text-secondary);
+  --body-gradient: radial-gradient(ellipse 120% 80% at 50% -30%, rgba(212, 175, 106, 0.07), transparent 55%),
+    radial-gradient(ellipse 80% 50% at 100% 50%, rgba(96, 165, 250, 0.04), transparent 45%);
+
+  --cpu-chart-line: #2dd4bf;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+
+  --bg-base: #f1f5f9;
+  --bg-elevated: #ffffff;
+  --bg-card: #ffffff;
+  --bg-card-hover: #f8fafc;
+  --bg-input: #f1f5f9;
+
+  --border-subtle: rgba(15, 23, 42, 0.06);
+  --border-default: rgba(15, 23, 42, 0.12);
+  --border-strong: rgba(180, 140, 60, 0.35);
+
+  --accent: #b45309;
+  --accent-bright: #d97706;
+  --accent-muted: rgba(180, 83, 9, 0.12);
+  --accent-glow: rgba(180, 83, 9, 0.08);
+
+  --text: #0f172a;
+  --text-secondary: #475569;
+  --text-tertiary: #64748b;
+  --danger: #dc2626;
+  --danger-bg: rgba(220, 38, 38, 0.08);
+  --safe: #16a34a;
+  --safe-bg: rgba(22, 163, 74, 0.08);
+  --info: #2563eb;
+  --info-bg: rgba(37, 99, 235, 0.08);
+
+  --anomaly-bg: rgba(220, 38, 38, 0.06);
+  --anomaly-border: rgba(220, 38, 38, 0.2);
+  --normal-bg: rgba(22, 163, 74, 0.06);
+  --normal-border: rgba(22, 163, 74, 0.18);
+
+  --row-anomaly-fg: #991b1b;
+  --row-normal-fg: #166534;
+  --badge-anomaly-bg: rgba(220, 38, 38, 0.12);
+  --badge-anomaly-fg: #991b1b;
+  --badge-normal-bg: rgba(22, 163, 74, 0.12);
+  --badge-normal-fg: #166534;
+
+  --banner-danger-fg: #7f1d1d;
+  --banner-info-fg: #1e3a8a;
+  --banner-success-fg: #14532d;
+
+  --btn-danger-fg: #991b1b;
+  --btn-danger-bg: rgba(220, 38, 38, 0.1);
+  --btn-danger-bg-hover: rgba(220, 38, 38, 0.16);
+
+  --table-row-hover: rgba(15, 23, 42, 0.04);
+
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 4px 20px rgba(15, 23, 42, 0.08);
+  --shadow-glow: 0 0 0 1px var(--accent-glow), 0 8px 28px rgba(15, 23, 42, 0.08);
+
+  --hero-gradient-start: #0f172a;
+  --hero-gradient-end: #475569;
+  --body-gradient: radial-gradient(ellipse 120% 80% at 50% -20%, rgba(180, 83, 9, 0.06), transparent 50%),
+    radial-gradient(ellipse 70% 50% at 100% 0%, rgba(37, 99, 235, 0.04), transparent 45%);
+
+  --cpu-chart-line: #0d9488;
+}
+
+/* Shared non-color tokens */
+:root {
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --ease: cubic-bezier(0.4, 0, 0.2, 1);
+  --duration: 180ms;
+}
+
+@media (prefers-contrast: more) {
+  [data-theme="light"] {
+    --border-default: rgba(15, 23, 42, 0.22);
+    --text-secondary: #334155;
+  }
+
+  [data-theme="dark"] {
+    --border-default: rgba(148, 163, 184, 0.28);
+    --text-secondary: #cbd5e1;
+  }
+}
